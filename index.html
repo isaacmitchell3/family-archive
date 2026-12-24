@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Family Archive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="unlock.css">
+</head>
+<body>
+<form id="lock" hidden>
+  <h1>Family Archive</h1>
+  <p class="soft">Type the family password to open it.</p>
+  <label for="pw">Password</label>
+  <input class="field" id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+  <label class="tick"><input type="checkbox" id="showPw"> Show what I type</label>
+  <label class="tick"><input type="checkbox" id="keep" checked> Stay signed in on this device</label>
+  <button class="btn" id="open">Open</button>
+  <p id="msg" role="alert"></p>
+</form>
+<noscript>This page needs JavaScript turned on.</noscript>
+<script src="vendor/d3.min.js" defer></script>
+<script src="vendor/topojson-client.min.js" defer></script>
+<script src="vendor/maps.js" defer></script>
+<script src="unlock.js" defer></script>
+</body>
+</html>

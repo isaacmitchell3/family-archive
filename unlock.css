@@ -1,0 +1,20 @@
+/* The password page only. The archive's own styles are inside the encrypted file. */
+@font-face{font-family:Gentium;src:url(vendor/fonts/gentium-book-plus-latin-ext-400-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Gentium;src:url(vendor/fonts/gentium-book-plus-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Gentium;font-style:italic;src:url(vendor/fonts/gentium-book-plus-latin-ext-400-italic.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Gentium;font-style:italic;src:url(vendor/fonts/gentium-book-plus-latin-400-italic.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Public;src:url(vendor/fonts/public-sans-latin-ext-400-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Public;src:url(vendor/fonts/public-sans-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Public;font-weight:500;src:url(vendor/fonts/public-sans-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:light;--paper:#f8f5ed;--card:#fefcf7;--ink:#2b2822;--soft:#6b6558;--line:#e2dccd}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#f8f5ed;color:#2b2822;font:14px/1.5 Public,system-ui,sans-serif}
+button,input{font:inherit;color:inherit}h1{font-family:Gentium,Georgia,serif;font-weight:400;line-height:1.2;margin:0}p{margin:0}
+.soft{color:#6b6558}.field{width:100%;border:1px solid #e2dccd;background:#fff;padding:0 14px}:focus-visible{outline:2px solid #42627d;outline-offset:2px}
+#lock .btn{display:flex;align-items:center;height:44px;border:0;border-radius:22px;background:#2b2822;color:#fefcf7;cursor:pointer}
+#lock{max-width:340px;margin:18vh auto 0;padding:0 20px}
+#lock h1{font-size:40px;text-align:center;margin-bottom:8px}#lock>p.soft{text-align:center;margin-bottom:28px}
+#lock label{display:block;margin-bottom:6px}#lock .field{height:44px;border-radius:22px;font-size:16px;margin-bottom:14px}
+#lock .tick{display:flex;gap:8px;align-items:center;margin-bottom:10px}#lock .tick input{width:17px;height:17px;accent-color:#42627d}
+#lock .btn{margin-top:14px;width:100%;justify-content:center}#lock .btn:disabled{opacity:.6}
+#msg{min-height:3em;margin-top:14px;text-align:center;color:#963d33}
